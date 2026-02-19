@@ -1,0 +1,41 @@
+🧠 Architecture Before Coding
+I structured the microsite using feature-based content blocks 
+and composables to separate business logic from UI. 
+The site supports SSR and can be statically generated. 
+AI generation is abstracted behind a service layer.
+
+blocks/ → reusable marketing components
+composables/ → logic separation
+server/api/ → SSR-aware backend endpoints
+content/ → mock CMS
+dynamic [slug] → microsite expansion
+ui/ → atomic reusable components
+
+.
+├── components/
+│   ├── blocks/
+│   │   ├── HeroBlock.vue
+│   │   ├── FeatureBlock.vue
+│   │   └── CtaBlock.vue
+│   └── ui/
+│       └── BaseButton.vue
+│
+├── composables/
+│   ├── useSeo.ts
+│   ├── useContent.ts
+│   └── useAi.ts
+│
+├── content/
+│   └── homepage.json
+│
+├── pages/
+│   ├── index.vue
+│   └── [slug].vue
+│
+├── server/
+│   └── api/
+│       └── generate.post.ts
+│
+├── tests/
+│   ├── unit/
+│   └── e2e/
