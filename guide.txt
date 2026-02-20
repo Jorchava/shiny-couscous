@@ -39,3 +39,9 @@ ui/ → atomic reusable components
 ├── tests/
 │   ├── unit/
 │   └── e2e/
+
+pages / index.vue I used dynamic component resolution to support CMS-driven rendering.
+
+components / CtaBlock.vue I handle internal vs external navigation differently to preserve client-side routing. (using NuxtLink instead of just anchor)
+
+components / FeatureBlock.vue I use semantic elements like article for grouped content and avoid unstable keys.

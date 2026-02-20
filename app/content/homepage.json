@@ -1,0 +1,26 @@
+{
+  "seo": {
+    "title": "AI Launch Platform",
+    "description": "Build and launch marketing microsites with AI-powered content."
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "title": "Launch Faster with AI",
+      "subtitle": "Build marketing pages in minutes."
+    },
+    {
+      "type": "feature",
+      "features": [
+        "SSR Ready",
+        "SEO Optimized",
+        "AI Content Generation"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Generate AI Copy",
+      "action": "/api/generate"
+    }
+  ]
+}
